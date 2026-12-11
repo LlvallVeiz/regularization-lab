@@ -1,0 +1,16 @@
+[package]
+name = "regularization-lab"
+version = "0.1.0"
+edition = "2021"
+description = "Ridge, lasso, and elastic net regression from scratch in std-only Rust: closed-form ridge, coordinate-descent lasso, polynomial overfitting, coefficient paths, k-fold CV, and empirical bias-variance."
+license = "MIT"
+readme = "README.md"
+keywords = ["machine-learning", "regularization", "ridge", "lasso", "elastic-net"]
+categories = ["science", "mathematics"]
+
+# Intentionally zero external dependencies: linear algebra, the PRNG, and
+# every estimator below are implemented from first principles on top of std.
+[dependencies]
+
+[profile.release]
+opt-level = 3
